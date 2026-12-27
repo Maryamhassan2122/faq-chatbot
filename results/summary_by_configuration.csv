@@ -1,0 +1,13 @@
+configuration,split,questions,overall_accuracy,utility,answer_accuracy,incorrect_answer_pct,unknown_detection,missed_or_clarify_pct,top3_retrieval
+"1. Original parameters (0.60 / 0.30, no margin)",tuning,81,79.0,69.1,74.6,4.9,94.4,20.6,96.8
+"1. Original parameters (0.60 / 0.30, no margin)",blind,49,61.2,24.5,55.3,18.4,81.8,26.3,84.2
+"1. Original parameters (0.60 / 0.30, no margin)",all,130,72.3,52.3,67.3,10.0,89.7,22.8,92.1
+2. + spelling correction & vocab guard,tuning,81,85.2,72.8,82.5,6.2,94.4,11.1,96.8
+2. + spelling correction & vocab guard,blind,49,67.3,30.6,63.2,18.4,81.8,18.4,84.2
+2. + spelling correction & vocab guard,all,130,78.5,56.9,75.2,10.8,89.7,13.9,92.1
+2b. Balanced preset (0.60 / 0.30 / margin 0.05),tuning,81,81.5,74.1,76.2,3.7,100.0,19.0,96.8
+2b. Balanced preset (0.60 / 0.30 / margin 0.05),blind,49,65.3,49.0,60.5,8.2,81.8,34.2,84.2
+2b. Balanced preset (0.60 / 0.30 / margin 0.05),all,130,75.4,64.6,70.3,5.4,93.1,24.8,92.1
+3. Tuned (0.9 / 0.30 / margin 0.12),tuning,81,80.2,80.2,74.6,0.0,100.0,25.4,96.8
+3. Tuned (0.9 / 0.30 / margin 0.12),blind,49,63.3,59.2,52.6,2.0,100.0,44.7,84.2
+3. Tuned (0.9 / 0.30 / margin 0.12),all,130,73.8,72.3,66.3,0.8,100.0,32.7,92.1

@@ -1,0 +1,131 @@
+test_id,question,expected_id,type,split,status,pred,top_score,in_top3,outcome
+T001,What is the minimum attendance requirement?,FAQ023,exact,test,answer,FAQ023,0.6550556644112389,True,correct
+T002,How can I check my results?,FAQ032,exact,dev,answer,FAQ032,0.5740142859557396,True,correct
+T003,Can I add or drop a course?,FAQ043,exact,test,answer,FAQ043,0.7539180152824483,True,correct
+T004,How can I apply for a scholarship?,FAQ053,exact,dev,answer,FAQ053,0.5403883000825517,True,correct
+T005,What is the fee structure?,FAQ012,exact,test,answer,FAQ012,0.5293411596545676,True,correct
+T006,Is there an entry test for admission?,FAQ004,exact,dev,answer,FAQ004,0.7509316202526696,True,correct
+T007,how do i submit my admission form online,FAQ001,reworded,test,answer,FAQ001,0.49829553943000493,True,correct
+T008,which papers do I need to bring when applying,FAQ002,reworded,dev,unknown,,0.23133515453961956,True,missed
+T009,till when can I send my application,FAQ003,reworded,test,answer,FAQ003,0.37590838649598807,True,correct
+T010,do I have to sit for a test before getting in,FAQ004,reworded,dev,answer,FAQ004,0.3988988283989535,True,correct
+T011,how much money do I have to pay each semester,FAQ012,reworded,test,answer,FAQ012,0.3302789448959734,True,correct
+T012,what are the ways to pay tuition,FAQ013,reworded,dev,answer,FAQ013,0.4885643322909201,True,correct
+T013,what if I pay my fee after the due date,FAQ015,reworded,test,clarify,,0.4750665899443137,False,clarify
+T014,can I split my tuition into parts,FAQ016,reworded,dev,answer,FAQ016,0.4904926713713392,True,correct
+T015,what percentage of classes must I attend,FAQ023,reworded,test,answer,FAQ023,0.5299553112666333,True,correct
+T016,"I missed too many classes, what will happen",FAQ024,reworded,dev,clarify,,0.3519815943164659,True,clarify
+T017,where can I see how many lectures I have attended,FAQ025,reworded,test,clarify,,0.3632625791400214,True,clarify
+T018,where do I download my admit card,FAQ031,reworded,dev,answer,FAQ031,0.37338278525961766,True,correct
+T019,"I am not satisfied with my marks, can they be re-evaluated",FAQ033,reworded,test,answer,FAQ033,0.5580558366654346,True,correct
+T020,what GPA scale do you follow,FAQ034,reworded,dev,answer,FAQ034,0.41131256785815595,True,correct
+T021,how many courses can I take in one semester,FAQ044,reworded,test,clarify,,0.40268245470920777,True,clarify
+T022,"I failed a subject, can I take it again",FAQ045,reworded,dev,answer,FAQ045,0.4773269983820395,True,correct
+T023,which teacher is assigned to guide me academically,FAQ046,reworded,test,answer,FAQ046,0.42496198134863883,True,correct
+T024,do you give financial help to poor students,FAQ052,reworded,dev,answer,FAQ052,0.3450771653642158,True,correct
+T025,what grades do I need to continue my scholarship,FAQ055,reworded,test,answer,FAQ055,0.4019957145358933,True,correct
+T026,"I lost my student card, what now",FAQ060,reworded,dev,answer,FAQ060,0.42701148825565616,True,correct
+T027,how do I get in touch with the administration,FAQ062,reworded,test,unknown,,0.2634007671415013,True,missed
+T028,is there a charge for submitting the admission form,FAQ007,reworded,dev,answer,FAQ007,0.4910304497763311,True,correct
+T029,does tuition go up every semester,FAQ018,reworded,test,answer,FAQ018,0.4906989552078839,True,correct
+T030,where can I stay near campus,FAQ068,reworded,dev,answer,FAQ068,0.3468242606116597,True,correct
+T031,what time does the library close,FAQ072,reworded,test,answer,FAQ072,0.583302979321894,True,correct
+T032,I forgot my portal login,FAQ063,reworded,dev,answer,FAQ063,0.5626468805471236,True,correct
+T033,wat is the minimun atendance requirment,FAQ023,typo,test,answer,FAQ023,0.6536923008324408,True,correct
+T034,how can i pya my fess,FAQ013,typo,dev,unknown,,0.02349695423986392,False,missed
+T035,scholarhsip aplication proces,FAQ053,typo,test,clarify,,0.5898220436221687,True,clarify
+T036,when is the last dat for admisson,FAQ003,typo,dev,unknown,,0.2930963726390569,True,missed
+T037,how to chek my reslt,FAQ032,typo,test,answer,FAQ032,0.5740142859557396,True,correct
+T038,rechekcing of paper,FAQ033,typo,dev,answer,FAQ033,0.6273258043750927,True,correct
+T039,grading sistem and gpa,FAQ034,typo,test,answer,FAQ034,0.3701917280766313,True,correct
+T040,wher can i fnd academic calender,FAQ061,typo,dev,answer,FAQ061,0.6404259909822486,True,correct
+T041,how do i regester for corses,FAQ041,typo,test,answer,FAQ041,0.6485374488675661,True,correct
+T042,is there entery test,FAQ004,typo,dev,answer,FAQ004,0.6180879067628418,True,correct
+T043,can i transfr from other universty,FAQ006,typo,test,answer,FAQ006,0.590297872053901,True,correct
+T044,librery timmings,FAQ072,typo,dev,clarify,,0.43897613350076026,True,clarify
+T045,Fees kaise pay karni hain?,FAQ013,roman_urdu,test,answer,FAQ013,0.3949614960020809,True,correct
+T046,Attendance kitni honi chahiye?,FAQ023,roman_urdu,dev,answer,FAQ023,0.35529204700908,True,correct
+T047,Admission ki last date kya hai?,FAQ003,roman_urdu,test,answer,FAQ003,0.5482505893790438,True,correct
+T048,Scholarship ke liye apply kaise karun?,FAQ053,roman_urdu,dev,clarify,,0.556710913170168,True,clarify
+T049,result kab aayega,FAQ032,roman_urdu,test,answer,FAQ032,0.4389861385261469,True,correct
+T050,mera paper dobara check kaise hoga,FAQ033,roman_urdu,dev,answer,FAQ033,0.35233792947857656,True,correct
+T051,fees ki qist ho sakti hai?,FAQ016,roman_urdu,test,answer,FAQ016,0.41828358110037916,True,correct
+T052,hostel mein rehne ke liye kya karna hoga,FAQ068,roman_urdu,dev,clarify,,0.45411945315464475,True,clarify
+T053,entry test kab hota hai,FAQ004,roman_urdu,test,answer,FAQ004,0.6018810976835245,True,correct
+T054,course drop kaise karte hain,FAQ043,roman_urdu,dev,answer,FAQ043,0.4616478116208831,True,correct
+T055,attendance kam ho jaye to kya hoga,FAQ024,roman_urdu,test,answer,FAQ024,0.38826294037944825,True,correct
+T056,fee wapis kese milegi,FAQ017,roman_urdu,dev,unknown,,0.28066099544167544,True,missed
+T057,student card kho gaya hai,FAQ060,roman_urdu,test,unknown,,0.23467291509456856,True,missed
+T058,library ka time kya hai,FAQ072,roman_urdu,dev,answer,FAQ072,0.711402325091041,True,correct
+T059,scholarship ki last date kab hai,FAQ058,roman_urdu,test,answer,FAQ058,0.5148946381366778,True,correct
+T060,bimari ki wajah se chutti kaise milegi,FAQ026,roman_urdu,dev,unknown,,0.18585305015308443,True,missed
+T061,university ka rabta number kya hai,FAQ062,roman_urdu,test,unknown,,0.20281814150264205,True,missed
+T062,course repeat karna ho to kya karein,FAQ045,roman_urdu,dev,answer,FAQ045,0.6166629903263492,True,correct
+T063,roll number slip kahan se milegi,FAQ031,roman_urdu,test,answer,FAQ031,0.6763954372893759,True,correct
+T064,What is the capital of France?,,unrelated,test,unknown,,0.01142105053755471,,rejected
+T065,tell me a joke,,unrelated,dev,unknown,,0.006076488031042772,,rejected
+T066,who won the cricket match yesterday,,unrelated,test,unknown,,0.010991463643275155,,rejected
+T067,how to cook biryani,,unrelated,dev,unknown,,0.01448415209564102,,rejected
+T068,what is the price of bitcoin,,unrelated,test,unknown,,0.010839376726353657,,rejected
+T069,what is the weather in Karachi today,,unrelated,dev,unknown,,0.012905815143890461,,rejected
+T070,recommend a good movie to watch,,unrelated,test,unknown,,0.01866351710662857,,rejected
+T071,how do I learn python programming,,unrelated,dev,clarify,,0.44128132098835626,,rejected
+T072,biryani ki recipe batao,,unrelated,test,unknown,,0.010732649525413926,,rejected
+T073,cricket match ka score kya hai,,unrelated,dev,unknown,,0.011279643247352492,,rejected
+T074,Do you offer a PhD in astrophysics?,,out_of_scope,test,unknown,,0.26395101619571243,,rejected
+T075,Where can I park my car on campus?,,out_of_scope,dev,unknown,,0.019627920940962936,,rejected
+T076,What is the vice chancellor's salary?,,out_of_scope,test,unknown,,0.01209932752324056,,rejected
+T077,Is there a swimming pool on campus?,,out_of_scope,dev,unknown,,0.007972751719389328,,rejected
+T078,Does the university offer MBBS?,,out_of_scope,test,unknown,,0.2115778403832899,,rejected
+T079,Can I bring my pet to campus?,,out_of_scope,dev,unknown,,0.14917897816955683,,rejected
+T080,How many students were admitted last year?,,out_of_scope,test,unknown,,0.1561148872373786,,rejected
+T081,Which university is ranked number one in the world?,,out_of_scope,dev,unknown,,0.27034885552771537,,rejected
+B001,what is the procedure to get enrolled in a degree program,FAQ001,reworded,blind,clarify,,0.34184336988078917,False,clarify
+B002,what certificates should I attach with my form,FAQ002,reworded,blind,unknown,,0.2074509551751182,False,missed
+B003,will I need to pass an exam to be admitted,FAQ004,reworded,blind,unknown,,0.2833411440077265,False,missed
+B004,what are the minimum marks needed in FSc to apply,FAQ005,reworded,blind,clarify,,0.32399616291000344,True,clarify
+B005,is it possible to move to your university from another one,FAQ006,reworded,blind,unknown,,0.010989221383923914,False,missed
+B006,how can I get the money back if I leave the program,FAQ017,reworded,blind,unknown,,0.2570347047437209,False,missed
+B007,is there a penalty for paying my dues late,FAQ015,reworded,blind,answer,FAQ015,0.46305515552838183,True,correct
+B008,how do I know my attendance percentage,FAQ025,reworded,blind,answer,FAQ023,0.43296354574627294,True,wrong
+B009,can I take sick leave,FAQ026,reworded,blind,answer,FAQ026,0.4267620505834636,True,correct
+B010,where are my grades posted,FAQ032,reworded,blind,unknown,,0.25243621086764656,True,missed
+B011,what happens when I do not appear in a paper,FAQ035,reworded,blind,unknown,,0.2727766215332106,True,missed
+B012,how are letter grades converted to points,FAQ034,reworded,blind,answer,FAQ034,0.41887853137517383,True,correct
+B013,what is the process to sign up for subjects each term,FAQ041,reworded,blind,unknown,,0.22780108457348372,True,missed
+B014,how can I withdraw from a class,FAQ043,reworded,blind,unknown,,0.23145252706201397,True,missed
+B015,what is the highest number of credit hours I can take,FAQ044,reworded,blind,answer,FAQ044,0.5684778593822628,True,correct
+B016,who do I report to for academic guidance,FAQ046,reworded,blind,clarify,,0.36780733854885317,True,clarify
+B017,what funding options exist for deserving students,FAQ052,reworded,blind,unknown,,0.13701168169794978,True,missed
+B018,what paperwork is needed for the scholarship form,FAQ053,reworded,blind,answer,FAQ053,0.4303934135046305,True,correct
+B019,will my scholarship stop if my GPA drops,FAQ055,reworded,blind,unknown,,0.2214572486781918,False,missed
+B020,does the university run buses for students,FAQ070,reworded,blind,unknown,,0.21834142000735354,True,missed
+B021,how do I borrow a book from the library,FAQ073,reworded,blind,answer,FAQ073,0.7444573693369858,True,correct
+B022,can I take a break from studies for a semester,FAQ048,reworded,blind,answer,FAQ048,0.3498466518216465,True,correct
+B023,admision requirments,FAQ002,typo,blind,clarify,,0.31007656606979683,True,clarify
+B024,how to aply for scholarshp,FAQ053,typo,blind,answer,FAQ053,0.5403883000825517,True,correct
+B025,fee refnd procedure,FAQ017,typo,blind,answer,FAQ017,0.5695149748035961,True,correct
+B026,atendance shortge problem,FAQ024,typo,blind,answer,FAQ024,0.3907861627017314,True,correct
+B027,wher is the acadmic calendar,FAQ061,typo,blind,answer,FAQ061,0.6408824337767407,True,correct
+B028,hostle fee,FAQ069,typo,blind,answer,FAQ069,0.7548226603199116,True,correct
+B029,admission ke liye kaunse documents chahiye,FAQ002,roman_urdu,blind,answer,FAQ002,0.4190427537135664,True,correct
+B030,fees ki last date kab hai,FAQ014,roman_urdu,blind,answer,FAQ014,0.463241605309702,True,correct
+B031,late fees ka jurmana kitna hota hai,FAQ015,roman_urdu,blind,answer,FAQ015,0.48459729017748376,True,correct
+B032,exam ka roll number slip kaise download karun,FAQ031,roman_urdu,blind,answer,FAQ031,0.7559275823494005,True,correct
+B033,result kahan dekhna hai,FAQ032,roman_urdu,blind,answer,FAQ032,0.32105052634072206,True,correct
+B034,course add ya drop karna hai,FAQ043,roman_urdu,blind,answer,FAQ043,0.7539180152824483,True,correct
+B035,scholarship kaise milti hai,FAQ052,roman_urdu,blind,clarify,,0.3211862841290645,True,clarify
+B036,hostel ki fees kitni hai,FAQ069,roman_urdu,blind,answer,FAQ069,0.5879197848212079,True,correct
+B037,university ki bus chalti hai kya,FAQ070,roman_urdu,blind,unknown,,0.2579895879970263,True,missed
+B038,password bhool gaya hun portal ka,FAQ063,roman_urdu,blind,answer,FAQ063,0.5030045196658652,True,correct
+B039,how tall is mount everest,,unrelated,blind,unknown,,0.29301612339761834,,rejected
+B040,what time is sunset today,,unrelated,blind,clarify,,0.39109539181372316,,rejected
+B041,write a poem about the sea,,unrelated,blind,unknown,,0.018021515227399837,,rejected
+B042,who is the president of the usa,,unrelated,blind,unknown,,0.16709725959834154,,rejected
+B043,kal ka mausam kaisa rahega,,unrelated,blind,unknown,,0.10751110934879207,,rejected
+B044,mujhe ek mazedar kahani sunao,,unrelated,blind,unknown,,0.14055098953361497,,rejected
+B045,Does the university have a football stadium?,,out_of_scope,blind,unknown,,0.21082440066590843,,rejected
+B046,Can I get a part-time job at the cafe?,,out_of_scope,blind,unknown,,0.25421932048980733,,rejected
+B047,What are the names of the professors in the physics department?,,out_of_scope,blind,unknown,,0.1986829978114949,,rejected
+B048,Is there an MBA program?,,out_of_scope,blind,clarify,,0.45520088893172367,,rejected
+B049,How many floors does the main building have?,,out_of_scope,blind,unknown,,0.21739860050488027,,rejected

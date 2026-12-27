@@ -1,0 +1,11 @@
+{
+  "university_name": "University Student Help Desk",
+  "tagline": "FAQ Assistant",
+  "word_weight": 0.9,
+  "threshold": 0.3,
+  "margin": 0.12,
+  "high": 0.55,
+  "medium": 0.4,
+  "spell_correct": true,
+  "vocab_guard": true
+}

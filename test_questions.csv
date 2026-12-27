@@ -1,0 +1,131 @@
+test_id,question,expected_id,type,split
+T001,What is the minimum attendance requirement?,FAQ023,exact,test
+T002,How can I check my results?,FAQ032,exact,dev
+T003,Can I add or drop a course?,FAQ043,exact,test
+T004,How can I apply for a scholarship?,FAQ053,exact,dev
+T005,What is the fee structure?,FAQ012,exact,test
+T006,Is there an entry test for admission?,FAQ004,exact,dev
+T007,how do i submit my admission form online,FAQ001,reworded,test
+T008,which papers do I need to bring when applying,FAQ002,reworded,dev
+T009,till when can I send my application,FAQ003,reworded,test
+T010,do I have to sit for a test before getting in,FAQ004,reworded,dev
+T011,how much money do I have to pay each semester,FAQ012,reworded,test
+T012,what are the ways to pay tuition,FAQ013,reworded,dev
+T013,what if I pay my fee after the due date,FAQ015,reworded,test
+T014,can I split my tuition into parts,FAQ016,reworded,dev
+T015,what percentage of classes must I attend,FAQ023,reworded,test
+T016,"I missed too many classes, what will happen",FAQ024,reworded,dev
+T017,where can I see how many lectures I have attended,FAQ025,reworded,test
+T018,where do I download my admit card,FAQ031,reworded,dev
+T019,"I am not satisfied with my marks, can they be re-evaluated",FAQ033,reworded,test
+T020,what GPA scale do you follow,FAQ034,reworded,dev
+T021,how many courses can I take in one semester,FAQ044,reworded,test
+T022,"I failed a subject, can I take it again",FAQ045,reworded,dev
+T023,which teacher is assigned to guide me academically,FAQ046,reworded,test
+T024,do you give financial help to poor students,FAQ052,reworded,dev
+T025,what grades do I need to continue my scholarship,FAQ055,reworded,test
+T026,"I lost my student card, what now",FAQ060,reworded,dev
+T027,how do I get in touch with the administration,FAQ062,reworded,test
+T028,is there a charge for submitting the admission form,FAQ007,reworded,dev
+T029,does tuition go up every semester,FAQ018,reworded,test
+T030,where can I stay near campus,FAQ068,reworded,dev
+T031,what time does the library close,FAQ072,reworded,test
+T032,I forgot my portal login,FAQ063,reworded,dev
+T033,wat is the minimun atendance requirment,FAQ023,typo,test
+T034,how can i pya my fess,FAQ013,typo,dev
+T035,scholarhsip aplication proces,FAQ053,typo,test
+T036,when is the last dat for admisson,FAQ003,typo,dev
+T037,how to chek my reslt,FAQ032,typo,test
+T038,rechekcing of paper,FAQ033,typo,dev
+T039,grading sistem and gpa,FAQ034,typo,test
+T040,wher can i fnd academic calender,FAQ061,typo,dev
+T041,how do i regester for corses,FAQ041,typo,test
+T042,is there entery test,FAQ004,typo,dev
+T043,can i transfr from other universty,FAQ006,typo,test
+T044,librery timmings,FAQ072,typo,dev
+T045,Fees kaise pay karni hain?,FAQ013,roman_urdu,test
+T046,Attendance kitni honi chahiye?,FAQ023,roman_urdu,dev
+T047,Admission ki last date kya hai?,FAQ003,roman_urdu,test
+T048,Scholarship ke liye apply kaise karun?,FAQ053,roman_urdu,dev
+T049,result kab aayega,FAQ032,roman_urdu,test
+T050,mera paper dobara check kaise hoga,FAQ033,roman_urdu,dev
+T051,fees ki qist ho sakti hai?,FAQ016,roman_urdu,test
+T052,hostel mein rehne ke liye kya karna hoga,FAQ068,roman_urdu,dev
+T053,entry test kab hota hai,FAQ004,roman_urdu,test
+T054,course drop kaise karte hain,FAQ043,roman_urdu,dev
+T055,attendance kam ho jaye to kya hoga,FAQ024,roman_urdu,test
+T056,fee wapis kese milegi,FAQ017,roman_urdu,dev
+T057,student card kho gaya hai,FAQ060,roman_urdu,test
+T058,library ka time kya hai,FAQ072,roman_urdu,dev
+T059,scholarship ki last date kab hai,FAQ058,roman_urdu,test
+T060,bimari ki wajah se chutti kaise milegi,FAQ026,roman_urdu,dev
+T061,university ka rabta number kya hai,FAQ062,roman_urdu,test
+T062,course repeat karna ho to kya karein,FAQ045,roman_urdu,dev
+T063,roll number slip kahan se milegi,FAQ031,roman_urdu,test
+T064,What is the capital of France?,,unrelated,test
+T065,tell me a joke,,unrelated,dev
+T066,who won the cricket match yesterday,,unrelated,test
+T067,how to cook biryani,,unrelated,dev
+T068,what is the price of bitcoin,,unrelated,test
+T069,what is the weather in Karachi today,,unrelated,dev
+T070,recommend a good movie to watch,,unrelated,test
+T071,how do I learn python programming,,unrelated,dev
+T072,biryani ki recipe batao,,unrelated,test
+T073,cricket match ka score kya hai,,unrelated,dev
+T074,Do you offer a PhD in astrophysics?,,out_of_scope,test
+T075,Where can I park my car on campus?,,out_of_scope,dev
+T076,What is the vice chancellor's salary?,,out_of_scope,test
+T077,Is there a swimming pool on campus?,,out_of_scope,dev
+T078,Does the university offer MBBS?,,out_of_scope,test
+T079,Can I bring my pet to campus?,,out_of_scope,dev
+T080,How many students were admitted last year?,,out_of_scope,test
+T081,Which university is ranked number one in the world?,,out_of_scope,dev
+B001,what is the procedure to get enrolled in a degree program,FAQ001,reworded,blind
+B002,what certificates should I attach with my form,FAQ002,reworded,blind
+B003,will I need to pass an exam to be admitted,FAQ004,reworded,blind
+B004,what are the minimum marks needed in FSc to apply,FAQ005,reworded,blind
+B005,is it possible to move to your university from another one,FAQ006,reworded,blind
+B006,how can I get the money back if I leave the program,FAQ017,reworded,blind
+B007,is there a penalty for paying my dues late,FAQ015,reworded,blind
+B008,how do I know my attendance percentage,FAQ025,reworded,blind
+B009,can I take sick leave,FAQ026,reworded,blind
+B010,where are my grades posted,FAQ032,reworded,blind
+B011,what happens when I do not appear in a paper,FAQ035,reworded,blind
+B012,how are letter grades converted to points,FAQ034,reworded,blind
+B013,what is the process to sign up for subjects each term,FAQ041,reworded,blind
+B014,how can I withdraw from a class,FAQ043,reworded,blind
+B015,what is the highest number of credit hours I can take,FAQ044,reworded,blind
+B016,who do I report to for academic guidance,FAQ046,reworded,blind
+B017,what funding options exist for deserving students,FAQ052,reworded,blind
+B018,what paperwork is needed for the scholarship form,FAQ053,reworded,blind
+B019,will my scholarship stop if my GPA drops,FAQ055,reworded,blind
+B020,does the university run buses for students,FAQ070,reworded,blind
+B021,how do I borrow a book from the library,FAQ073,reworded,blind
+B022,can I take a break from studies for a semester,FAQ048,reworded,blind
+B023,admision requirments,FAQ002,typo,blind
+B024,how to aply for scholarshp,FAQ053,typo,blind
+B025,fee refnd procedure,FAQ017,typo,blind
+B026,atendance shortge problem,FAQ024,typo,blind
+B027,wher is the acadmic calendar,FAQ061,typo,blind
+B028,hostle fee,FAQ069,typo,blind
+B029,admission ke liye kaunse documents chahiye,FAQ002,roman_urdu,blind
+B030,fees ki last date kab hai,FAQ014,roman_urdu,blind
+B031,late fees ka jurmana kitna hota hai,FAQ015,roman_urdu,blind
+B032,exam ka roll number slip kaise download karun,FAQ031,roman_urdu,blind
+B033,result kahan dekhna hai,FAQ032,roman_urdu,blind
+B034,course add ya drop karna hai,FAQ043,roman_urdu,blind
+B035,scholarship kaise milti hai,FAQ052,roman_urdu,blind
+B036,hostel ki fees kitni hai,FAQ069,roman_urdu,blind
+B037,university ki bus chalti hai kya,FAQ070,roman_urdu,blind
+B038,password bhool gaya hun portal ka,FAQ063,roman_urdu,blind
+B039,how tall is mount everest,,unrelated,blind
+B040,what time is sunset today,,unrelated,blind
+B041,write a poem about the sea,,unrelated,blind
+B042,who is the president of the usa,,unrelated,blind
+B043,kal ka mausam kaisa rahega,,unrelated,blind
+B044,mujhe ek mazedar kahani sunao,,unrelated,blind
+B045,Does the university have a football stadium?,,out_of_scope,blind
+B046,Can I get a part-time job at the cafe?,,out_of_scope,blind
+B047,What are the names of the professors in the physics department?,,out_of_scope,blind
+B048,Is there an MBA program?,,out_of_scope,blind
+B049,How many floors does the main building have?,,out_of_scope,blind
